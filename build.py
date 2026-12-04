@@ -1,7 +1,7 @@
 import os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 NAME = "torn-insights"
 RAW = "https://raw.githubusercontent.com/eugene-torn-scripts/torn-insights/main/torn-insights.user.js"
 CORE = ["util.js", "stats.js", "racing.js", "crimes.js", "job.js", "merits.js", "waste.js", "travel.js", "income.js"]
